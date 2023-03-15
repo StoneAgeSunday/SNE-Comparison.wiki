@@ -1,4 +1,3 @@
-# Description of Scripts
 ## Order of Executions
 There is a partial order in which the scripts must be run.
 sne_image_wide.py must be run before IWE_reboot.py is run. IWE_reboot.py can only be run after sne_image_wide.py has saved the IWE model to the directory. sne_image_wide.py creates the model, trains the model, and saves the model to the directory. The purpose of IWE_reboot.py is to further train the already existing model, and to save the most advanced model to the directory.
